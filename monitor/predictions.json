@@ -348,5 +348,12 @@
 "score": -0.5,
 "close": 1618.66,
 "method": "v2"
+},
+{
+"day": "2026-12-22",
+"state": "trung_tinh",
+"score": -0.5,
+"close": 1619.59,
+"method": "v2"
 }
 ]
